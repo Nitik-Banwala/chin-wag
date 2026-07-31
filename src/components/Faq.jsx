@@ -2,7 +2,6 @@
 import React, { useState } from 'react'
 import { FAQ_DATA } from '@/utils/helper'
 
-
 const Faq = () => {
 
   const [active, setActive] = useState(2);

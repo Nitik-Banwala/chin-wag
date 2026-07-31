@@ -29,7 +29,7 @@ const Button = React.forwardRef(
         ref={ref}
         type={type}
         disabled={disabled}
-        className={`inline-flex items-center justify-center rounded-[65px] w-fit sm:text-base font-semibold leading-100 transition-colors duration-500 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-slate-900 disabled:cursor-not-allowed disabled:opacity-60 ${variantClass} ${className}`}
+        className={`inline-flex cursor-pointer items-center justify-center rounded-[65px] w-fit sm:text-base font-semibold leading-100 transition-colors duration-500 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-slate-900 disabled:cursor-not-allowed disabled:opacity-60 ${variantClass} ${className}`}
         {...props}
       >
         {children}
