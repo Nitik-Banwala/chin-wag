@@ -20,8 +20,8 @@ const Benefit = () => {
                         )
                     })}
                 </div>
-            </div>
-            
+            </div> 
+
             <div className=' absolute right-9 -mt-20 z-10'>
                 <Icons icon={'elipsthree'}/>
             </div>
